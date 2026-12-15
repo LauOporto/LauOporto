@@ -5,7 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=8B949E&center=true&vCenter=true&width=620&height=36&lines=T%C3%A9cnico+Universitario+en+Programaci%C3%B3n;Desarrollador+full+stack;Node.js+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+PostgreSQL;Resistencia%2C+Chaco+%F0%9F%87%A6%F0%9F%87%B7" alt="Técnico Universitario en Programación · Desarrollador full stack · Resistencia, Chaco" />
 
 <a href="mailto:lauti10oporto@gmail.com"><img src="https://img.shields.io/badge/Gmail-lauti10oporto%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Escribime por Gmail: lauti10oporto@gmail.com" /></a>
-<a href="https://www.linkedin.com/in/lautaro-oporto-aab185316/"><img src="https://img.shields.io/badge/LinkedIn-Lautaro%20Oporto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Mi perfil de LinkedIn: Lautaro Oporto" /></a>
+<a href="https://www.linkedin.com/in/lautaro-oporto/"><img src="https://img.shields.io/badge/LinkedIn-Lautaro%20Oporto-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Mi perfil de LinkedIn: Lautaro Oporto" /></a>
 
 </div>
 
